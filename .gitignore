@@ -16,3 +16,6 @@ model_sampah.pkl
 .venv/
 venv/
 env/
+static/
+dataset-resized/
+garbage-classification/

@@ -17,4 +17,4 @@ static/
 *.webp
 
 # Model (kalau tidak mau dipush)
-model_sampah.pkl
+py/model_sampah.pkl

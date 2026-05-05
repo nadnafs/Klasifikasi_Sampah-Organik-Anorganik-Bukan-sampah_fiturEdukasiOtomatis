@@ -12,7 +12,7 @@ data/
 *.jpg
 *.jpeg
 *.png
-
+model_sampah.pkl
 .venv/
 venv/
 env/

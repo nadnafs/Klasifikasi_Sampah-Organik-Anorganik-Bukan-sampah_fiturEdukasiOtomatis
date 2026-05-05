@@ -9,8 +9,6 @@ dataset/
 data/
 dataset-resized/
 garbage-classification/
-py/dataset-resized/
-py/garbage-classification/
 
 # Images dataset
 *.jpg

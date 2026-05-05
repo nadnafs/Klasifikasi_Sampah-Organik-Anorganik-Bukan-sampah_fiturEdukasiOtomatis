@@ -1,0 +1,12 @@
+# dataset folder
+dataset/
+data/
+
+# images
+*.jpg
+*.jpeg
+*.png
+
+.venv/
+venv/
+env/

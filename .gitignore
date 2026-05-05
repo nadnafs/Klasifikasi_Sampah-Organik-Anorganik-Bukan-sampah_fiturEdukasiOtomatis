@@ -17,4 +17,4 @@ garbage-classification/
 *.webp
 
 # Model (kalau tidak mau dipush)
-py/model_sampah.pkl
+model_sampah.pkl

@@ -9,7 +9,7 @@ dataset/
 data/
 dataset-resized/
 garbage-classification/
-
+static/
 # Images dataset
 *.jpg
 *.jpeg

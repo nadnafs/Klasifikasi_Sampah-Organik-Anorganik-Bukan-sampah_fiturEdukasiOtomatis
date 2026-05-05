@@ -1,21 +1,22 @@
-# Object file
-*.o
-
-# Ada Library Information
-*.ali
-
-# dataset folder
-dataset/
-data/
-
-# images
-*.jpg
-*.jpeg
-*.png
-model_sampah.pkl
+# Virtual Environment
 .venv/
 venv/
 env/
-static/
+py/.venv/
+
+# Dataset folders
+dataset/
+data/
 dataset-resized/
 garbage-classification/
+py/dataset-resized/
+py/garbage-classification/
+
+# Images dataset
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Model (kalau tidak mau dipush)
+py/model_sampah.pkl
